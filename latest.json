@@ -1,17 +1,18 @@
 {
  "schema": 1,
  "channel": "stable",
- "latest_version": "2.2",
- "latest_code": 13,
+ "latest_version": "2.3",
+ "latest_code": 14,
  "min_supported_version": "1.0",
+ "min_supported_code": 1,
  "mandatory": false,
- "published_at": "2026-12-19T20:24:00Z",
+ "published_at": "2026-12-19T20:39:00Z",
  "page_url": "https://yallakora-app.blogspot.com/2026/12/yalla-kora-app-download.html",
  "package": {
-  "filename": "yalla-kora-2.2.apk",
-  "url": "https://github.com/hassanmohamed17/yalla-kora-updates/releases/download/v2.2/yalla-kora-2.2.apk",
+  "filename": "yalla-kora-2.3.apk",
+  "url": "https://github.com/hassanmohamed17/yalla-kora-updates/releases/download/v2.3/yalla-kora-2.3.apk",
   "size": 1454108,
-  "sha256": "3c7e24517c2dcf9b0fe7bfe5f7f1c89eaa86d5402925ae4d8a29a6d82255ff24"
+  "sha256": "906c5bbd52af30ca208d9eebea7a65c59d53ef4b097bfaf8febf11221fe84633"
  },
- "release_notes_url": "https://github.com/hassanmohamed17/yalla-kora-updates/releases/tag/v2.2"
+ "release_notes_url": "https://github.com/hassanmohamed17/yalla-kora-updates/releases/tag/v2.3"
 }
