@@ -9,8 +9,8 @@ echo "etag [$E]"
 curl -s -w '\nHTTP %{http_code}\n' -X PUT \
  -H "Authorization: Bearer $T" -H "X-Goog-User-Project: $P" -H "Content-Type: application/json" -H "If-Match: $E" \
  -d '{"parameters":{
-   "latest_version":{"defaultValue":{"value":"2.7"},"description":"Latest app version name shown to the user"},
-   "latest_code":{"defaultValue":{"value":"18"},"description":"Latest versionCode. Newer than installed means an update is offered"},
+   "latest_version":{"defaultValue":{"value":"2.8"},"description":"Latest app version name shown to the user"},
+   "latest_code":{"defaultValue":{"value":"19"},"description":"Latest versionCode. Newer than installed means an update is offered"},
    "min_supported_code":{"defaultValue":{"value":"0"},"description":"Lowest versionCode still allowed; keep 0 so a phone that cannot read its own version is never blocked"},
    "mandatory":{"defaultValue":{"value":"false"},"description":"true blocks the app until the user updates"},
    "download_url":{"defaultValue":{"value":"https://github.com/hassanmohamed17/yalla-kora-updates/releases/latest/download/yalla-kora-latest.apk"},"description":"Where the update button sends the user"},
